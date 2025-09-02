@@ -7,6 +7,8 @@ import plotly.express as px
 from database import get_violations, owners, mark_fine_paid, add_owner, add_violation
 from datetime import datetime
 
+import utils.transport
+import utils.session
 st.title("🚦 SpeedPass - Traffic Monitoring Dashboard")
 
 DRIVER_FILE = "app/drivers.json"  # Correct path if drivers.json is inside app folder

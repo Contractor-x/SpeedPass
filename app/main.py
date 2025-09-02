@@ -5,6 +5,8 @@ from database import add_violation
 import random
 from datetime import datetime
 
+import utils.transport
+import utils.session
 while True:
     plate, owner = read_plate()
     speed = random.randint(80, 160)
